@@ -1,0 +1,15 @@
+{
+  "name": "horizon.thierry",
+  "title": "Horizon",
+  "version": "2.0.0",
+  "description": "Horizon, navigateur web sur QtWebEngine 6 pour Ubuntu Touch",
+  "maintainer": "Horizon local <horizon@example.invalid>",
+  "framework": "ubuntu-touch-24.04-1.x",
+  "architecture": "@CLICK_ARCH@",
+  "hooks": {
+    "horizon": {
+      "apparmor": "horizon.apparmor",
+      "desktop": "horizon.desktop"
+    }
+  }
+}

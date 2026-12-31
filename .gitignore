@@ -1,0 +1,18 @@
+# Construction Clickable (dont le Qt 6 téléchargé) et paquets
+build/
+.clickable/
+*.click
+
+# Archives
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+
+# Éditeurs et système
+*~
+*.swp
+.vscode/
+.idea/
+.DS_Store

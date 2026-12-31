@@ -1,0 +1,11 @@
+clickable_minimum_required: 8.0.0
+builder: custom
+build: bash ${ROOT}/build.sh
+kill: horizon
+framework: ubuntu-touch-24.04-1.x
+install_root_data:
+  - manifest.json
+  - assets/horizon.apparmor
+  - assets/horizon.desktop
+install_data:
+  assets/logo.svg: assets
