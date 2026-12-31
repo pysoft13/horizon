@@ -3,7 +3,7 @@
   "title": "Horizon",
   "version": "2.0.0",
   "description": "Horizon, navigateur web sur QtWebEngine 6 pour Ubuntu Touch",
-  "maintainer": "Horizon local <horizon@example.invalid>",
+  "maintainer": "thierry durand <thierry.durand@gmx.fr>",
   "framework": "ubuntu-touch-24.04-1.x",
   "architecture": "@CLICK_ARCH@",
   "hooks": {
